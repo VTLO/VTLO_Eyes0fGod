@@ -1,3 +1,8 @@
+<p align="right">
+  <img src="assets/readme/lang-en-on.png" alt="English" height="34">&nbsp;
+  <a href="README.fr.md"><img src="assets/readme/lang-fr-off.png" alt="Français" height="34"></a>
+</p>
+
 <p align="center">
   <a href="media/EyesOfGod_overview.mp4"><img src="assets/readme/hero.png" alt="EyesOfGod, Radio Sensing Toolkit: locate people under rubble, through walls and smoke, using radio instead of cameras" width="100%"></a>
 </p>
@@ -187,7 +192,7 @@ EyesOfGod analyses radio signals, including those of nearby routers and devices.
 
 ## Media
 
-- [Overview video](media/EyesOfGod_overview.mp4): technical specifications, detection capabilities and the rescue, medical, detection, security and space-probe applications.
+- [Overview video](media/EyesOfGod_overview.mp4) · [version française](media/EyesOfGod_overview_fr.mp4): technical specifications, detection capabilities and the rescue, medical, detection, security and space-probe applications.
 - [Classified archive](media/Classified/): earlier fictional films, including the documentary and INCIDENT 7-ECHO.
 
 ## Licence
